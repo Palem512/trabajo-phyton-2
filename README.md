@@ -62,7 +62,4 @@ Ejemplo de opciones del menú:
 - 7: Actualizar usuario
 - 8: Eliminar usuario
 
-## Sugerencias para entrega en GitHub
-- Subir el repositorio con la estructura indicada.
-- Incluir capturas de pantalla en el README (en la sección de ejemplos de uso).
-- Enviar el enlace por Classroom antes de la fecha de entrega.
+
